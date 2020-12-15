@@ -16,8 +16,8 @@ The main window can be separated into 5 solid blocks. Each will be described in 
 
 ![](https://cdn.discordapp.com/attachments/788457493135228960/788462048609697862/-1.png "Blocks numeration")
 
-1. List of loaded MIDIs
-2. List manipulation buttons. 
-3. Global settings prompt triggers.
-4. Modules global removal shortcuts
-5. Settings and conversion trigger.
+1. [List of loaded MIDIs]()
+2. [List manipulation buttons.]()
+3. [Global settings prompt triggers.]()
+4. [Modules global removal shortcuts.]()
+5. [Settings and conversion trigger.]()
