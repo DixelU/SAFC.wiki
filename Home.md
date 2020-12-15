@@ -4,13 +4,15 @@
 
 SAFC - is a low level (as of abstractions) midi converter (merger) with quite a few of low-level features written entirely (GUI + core) on C++.  
 
-This converter's main desire was *and still is* mainly repairment of corrupted midis and ppq/tempo change. This is why it has *converter* in its name.   Ability to merge midis with different ppq came as a side effect of this. 
+This converter's main desire was *and still is* mainly repairment of corrupted midis and [`PPQ`]()/[`Tempo`]() change. This is why it has *converter* in its name.   Ability to merge midis with different ppq came as a side effect of this. 
 
 The following manual will cover a few features one-by one and will be slowly expanding in the future.
 
 ## 1. Introduction
 As you open and maximize SAFC - you will see the following picture. The first thing to keep in mind while using this version of converter - every interactable object is wrapped into windows. So, you may say that SAFC is multiwindowed in some sense, though it doesn't use multiple `MS Windows` windows, but rather draws these windows inside the main window. 
+
 ![SAFC main window](https://cdn.discordapp.com/attachments/788457493135228960/788457966901788692/unknown.png "SAFC main window")
+
 Since all the UI is being drawn using a very basic framework, every single piece of UI was boiled down to the least amount of visible features. 
 The main window can be separated into 5 solid blocks. Each will be described in a wiki subpages. 
 
@@ -21,3 +23,19 @@ The main window can be separated into 5 solid blocks. Each will be described in 
 3. [Global settings prompt triggers.]()
 4. [Modules global removal shortcuts.]()
 5. [Settings and conversion trigger.]()
+
+## 2. GUI Interactions.
+
+Since UI was entirely made-up in a special "quasi-framework", some clarifications about it are needed.
+
+- Inner windows. Windows behave essentially in a same way as you may expect them to behave in `MS Windows` or most of any other modern user friendly OS.  
+You can drag them, hover one above the other, pop one of windows to the top by clicking it. And finally, obviously they cannot be detached from the app and into OS.
+- UI scaling. Since inner width of a pixel is fixed, and cannot be changed during UI initialization - the UI might look quite too tiny on modern resolutions (4K/8K). You can always change the pixel width on runtime by pressing `Alt+Arrow up/down`. 
+- **Fonted mode**.  
+(Here i'm implying that you had looked through description of 5 big parts of main window)  
+An experimental feature that was rolled out as a temporal "hotfix" that turned out to work quite well, enabling usage of one of your system fonts on per-symbolic level. Meaning that non-monospaced fonts will look ugly to say the least. You can enable it by going to [`Settings`]()->`Enable Fonts`, though i don't recommend using it, since it forces fonts map to refresh every 4 frames (as of now) and also because the settings of fonts are quite delicate and are heavily depended on your current pixel width and .
+- **Background ID**. That's all what is left of old shader-overlay experiment. Right now it controls nothing but a color of background. List of those:
+  - `0...3` - default orange-blue gradient.
+  - `3...` (with following exceptions) - dark gray background
+  - `69` - the background that's turning on on `1st of April`
+  - ?
