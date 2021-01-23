@@ -1,7 +1,5 @@
 ## This page contains some of the definitions and explanations on different important features of SAFC. 
 
-- Default save path is first MIDI’s file path (including filename and extension) + «.AfterSAFC.mid» postfix.
-
 - **PPQN**: `~Pulses per quarter note` i.e. maximum possible amount of minimal, non-zero length, non-overlapping notes in a single beat. Some apps also call it «MIDI Quality» and «Time base».
 	
 - **Offset**: - Shift of the midi from the real «beginning». Measured in «postprocessed» ticks i.e. is measured in *new* ticks of this particular MIDI.
@@ -28,3 +26,5 @@
 
 ## Additional features: 
 - **SAFC** checks for note events being «finished». Which means that if there’s not enough note-on events, additional note-offs will be added to the end of the track. Also it checks if note-off event appears when there’s no corresponding note-on. Those will ignored, with corresponding warning massage printing-out. 
+
+- Default save path is first MIDI’s file path (including filename and extension) + «.AfterSAFC.mid» postfix.
