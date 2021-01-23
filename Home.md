@@ -6,9 +6,10 @@
 
 SAFC - is a low level (as of abstractions) midi converter (merger) with quite a few of low-level features written entirely (GUI + core) on C++.  
 
-This converter's main desire was *and still is* mainly repairment of corrupted midis and [`PPQ`]()/[`Tempo`]() change. This is why it has *converter* in its name.   Ability to merge midis with different ppq came as a side effect of this. 
+This converter's main desire was *and still is* mainly repairment of corrupted midis and [`PPQ`](https://github.com/DixelU/SAFC/wiki/Direct-cutoff-of-different-definitions-from-older-Manual.)/[`Tempo`](https://github.com/DixelU/SAFC/wiki/Direct-cutoff-of-different-definitions-from-older-Manual.) change. This is why it has *converter* in its name.   Ability to merge midis with different ppq came as a side effect of this. 
 
 The following manual will cover a few features one-by one and will be slowly expanding in the future.
+Though, i'd recommend to read this [text](https://github.com/DixelU/SAFC/wiki/Direct-cutoff-of-different-definitions-from-older-Manual.)
 
 ## 1. Introduction
 As you open and maximize SAFC - you will see the following picture. The first thing to keep in mind while using this version of converter - every interactable object is wrapped into windows. So, you may say that SAFC is multiwindowed in some sense, though it doesn't use multiple `MS Windows` windows, but rather draws these windows inside the main window. 
