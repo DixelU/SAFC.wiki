@@ -18,9 +18,9 @@ Can be called by clicking the MIDI in list by right button. Shows settings of th
 12. **Ignore everything except specified.** *Specified events are notes, pitches and tempos.
 13. **A2A `~Apply to all`**. The settings in checkboxes will be applied to every MIDI in the list on click. 
 14. **Inplace merge toggle.** Enables/Disables inplace merge for specified MIDI.
-15. **Volume map.** Creates Volume map module and calls Volume map’s GUI window
-16. **Cut&Transpose.** Creates C&T module and calls C&T’s GUI window.
-17. **Pitch map.** - Placeholder for pitch map's GUI call
+15. [**Volume map.**]() Creates Volume map module and calls Volume map’s GUI window
+16. [**Cut&Transpose.**]() Creates C&T module and calls C&T’s GUI window.
+17. [**Pitch map.**]() - Placeholder for pitch map's GUI call
 18. **Apply.** Applies the settings in the window to the specified MIDI.
 19. **Collect Info.** Calls Single MIDI Info Collector window . 
 20. **Selection start tick.** Marks the start of select region.
