@@ -1,3 +1,7 @@
+CLI mode is enabled when SAFC is started with any nonzero number of arguments. 
+No GUI will be created for SAFC in this mode, the merge will be started immediately once the config will be parsed correctly.
+The info which was visible before only in GUI (Tracks number progression) - will be visible in console log.
+
 - ### First Argument (optional)
   - Path to the merge config of the following structure. 
 
