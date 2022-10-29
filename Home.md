@@ -1,8 +1,8 @@
 # SAFC - Simple *and fast* converter
 
-| SAFC icon as is in v1.2.4.0 |
+| SAFC icon as is in v1.3 |
 | --- |
-| ![SAFC Icon](https://cdn.discordapp.com/attachments/473803344859627530/788454950250348604/SAFC_idk.png) |
+| ![SAFC Icon](https://cdn.discordapp.com/attachments/788457493135228960/1035979463827128391/SAFC_Theta.png) |
 
 SAFC - is a low level (as of abstractions) midi converter (merger) with quite a few of low-level features written entirely (GUI + core) on C++.  
 
