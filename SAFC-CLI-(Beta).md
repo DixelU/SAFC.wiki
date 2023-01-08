@@ -31,6 +31,7 @@ The info which was visible before only in GUI (Tracks number progression) - will
                 "ignore_meta_rsb": false,                 // optional; bool;
                 "rsb_compression": false,                 // optional; bool;
                 "inplace_mergable": false,                // optional; bool;
+                "allow_sysex": false,                     // optional; bool;
             }
         ]
     }
