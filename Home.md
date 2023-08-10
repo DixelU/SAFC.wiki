@@ -37,13 +37,13 @@ The main window can be separated into 5 solid blocks. Each will be described in 
 Since UI was entirely made-up in a special "quasi-framework", some clarifications about it are needed.
 
 - Inner windows. Windows behave essentially in a same way as you may expect them to behave in `MS Windows` or most of any other modern user friendly OS.  
-You can drag them, hover one above the other, pop one of windows to the top by clicking it. And finally, obviously they cannot be detached from the app and into OS.
+You can drag them, hover one above the other, pop one of windows to the top by clicking it. Obviously they cannot be detached from the app into the OS.
 - UI scaling. Since inner width of a pixel is fixed, and cannot be changed during UI initialization - the UI might look quite too tiny on modern resolutions (4K/8K). You can always change the pixel width on runtime by pressing `Alt+Arrow up/down`. 
 - **Fonted mode**.  
-(Here i'm implying that you had looked through description of 5 big parts of main window)  
-An experimental feature that was rolled out as a temporal "hotfix" that turned out to work quite well, enabling usage of one of your system fonts on per-symbolic level. Meaning that non-monospaced fonts will look ugly to say the least. You can enable it by going to [`Settings`]()->`Enable Fonts`, though i don't recommend using it, since it forces fonts map to refresh every 4 frames (as of now) and also because the settings of fonts are quite delicate and are heavily depended on your current pixel width and .
+(Implications were made of reader being acknowledged of all of the above)  
+An experimental feature enabling usage of one of your system fonts (`Arial` by default) in the GUI. In case if you experience some difficulties, you are able to turn it off, and fall back to the older stick-based text rendering, by going to [`Settings`]()->`Disable Fonts`. I should note that the settings of fonts (height, height-to-width ratio) are quite delicate. Meaning that any change may require you to reload UI (you can do it either by pressing `F5` or reloading `SAFC`)
 - **Background ID**. That's all what is left of old shader-overlay experiment. Right now it controls nothing but a color of background. List of those:
   - `0...3` - default orange-blue gradient.
   - `3...` (with following exceptions) - dark gray background
-  - `69` - the background that's turning on on `1st of April`
-  - ?
+  - `69` - the background that's turning on `1st of April`
+  - `100` - (inaccesible) - white background - `SAFC birthday - 31st of August`
