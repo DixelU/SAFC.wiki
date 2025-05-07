@@ -32,6 +32,8 @@ The info which was visible before only in GUI (Tracks number progression) - will
                 "rsb_compression": false,                 // optional; bool;
                 "inplace_mergable": false,                // optional; bool;
                 "allow_sysex": false                      // optional; bool;
+                "enable_zero_velocity": false,            // optional; bool;
+                "apply_offset_after": false               // optional; bool;
             }
         ]
     }
