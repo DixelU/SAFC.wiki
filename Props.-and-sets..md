@@ -14,7 +14,7 @@ Can be called by clicking the MIDI in a list by right click. Shows settings of t
 6. **Group ID** input field. - Seen as: `5` - Identifier of the thread that will process this MIDI. Value updates every time you add new MIDI (is set/overridden automatically).
 7. **Remove empty tracks checkbox.** - If checked, the track will be deleted in case of having no «important» events.
 8. **Remove merge «remnants» checkbox.** - If checked, remnants will be deleted.
-9. [**Other settings**](). - Opens up the window with additional processing settings.
+9. [**Other settings**](https://github.com/DixelU/SAFC/wiki/Other-MIDI-settings). - Opens up the window with additional processing settings.
 10. **A2A `~Apply to all`**. - Broadcast current settings in checkboxes to every other midi. 
 11. **Inplace merge checkbox.** - Enables/Disables inplace merge for specified MIDI.
 12. [**Volume map.**]() - Creates Volume map module and opens up its GUI window
