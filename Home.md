@@ -23,14 +23,14 @@ The main window can be separated into 5 solid blocks. Each will be described in 
 
 | Blocks numeration |
 | :---: |
-|  |
-
+| ![laksjdlkasd](https://github.com/user-attachments/assets/eea7ae2b-8e83-4615-a022-857d0cd3af00) |
 
 1. [List of loaded MIDIs](https://github.com/DixelU/SAFC/wiki/List-of-loaded-MIDIs)
 2. [List manipulation buttons.]()
 3. [Global settings prompt triggers.]()
 4. [Modules global removal shortcuts.]()
 5. [Settings and conversion trigger.]()
+*. [WIP]()
 
 ## 2. GUI Interactions.
 
@@ -38,12 +38,4 @@ Since UI was entirely made-up in a special "quasi-framework", some clarification
 
 - Inner windows. Windows behave essentially in a same way as you may expect them to behave in `MS Windows` or most of any other modern user friendly OS.  
 You can drag them, hover one above the other, pop one of windows to the top by clicking it. Obviously they cannot be detached from the app into the OS.
-- UI scaling. Since inner width of a pixel is fixed, and cannot be changed during UI initialization - the UI might look quite too tiny on modern resolutions (4K/8K). You can always change the pixel width on runtime by pressing `Alt+Arrow up/down`. 
-- **Fonted mode**.  
-(Implications were made of reader being acknowledged of all of the above)  
-An experimental feature enabling usage of one of your system fonts (`Arial` by default) in the GUI. In case if you experience some difficulties, you are able to turn it off, and fall back to the older stick-based text rendering, by going to [`Settings`]()->`Disable Fonts`. I should note that the settings of fonts (height, height-to-width ratio) are quite delicate. Meaning that any change may require you to reload UI (you can do it either by pressing `F5` or reloading `SAFC`)
-- **Background ID**. That's all what is left of old shader-overlay experiment. Right now it controls nothing but a color of background. List of those:
-  - `0...3` - default orange-blue gradient.
-  - `3...` (with following exceptions) - dark gray background
-  - `69` - the background that's turning on `1st of April`
-  - `100` - (inaccesible) - white background - `SAFC birthday - 31st of August`
+- UI scaling. Since inner width of a pixel is fixed, and cannot be changed after start - the UI might look quite too tiny on modern resolutions (4K/8K). You can always change the scaling in runtime by pressing `Alt+Arrow up/down`. 
