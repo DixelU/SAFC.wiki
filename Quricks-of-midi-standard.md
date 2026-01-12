@@ -1,0 +1,1 @@
+Todo: fill with all the shit SAFC has to face during file reading.
