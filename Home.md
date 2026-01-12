@@ -30,6 +30,7 @@ The main window can be separated into 5 solid blocks. Each will be described in 
 3. [Global settings prompt triggers.]()
 4. [Modules global removal shortcuts.]()
 5. [Settings and conversion trigger.]()
+
 *. [WIP]()
 
 ## 2. GUI Interactions.
