@@ -20,7 +20,7 @@ Can be called by clicking the MIDI in a list by right click. Shows settings of t
 | **Apply to all** | `A2A` | Broadcast current settings in checkboxes to every other midi |
 | **Inplace merge** checkbox | | Enables/Disables inplace merge for specified MIDI |
 | [**Volume map**](https://github.com/DixelU/SAFC/wiki/Volume-Map) | `Volume map ...` | Creates Volume map module and opens up its GUI window |
-| [**Cut and transpose**]() | `Cut & Transpose...` | Creates C&T module and opens up its GUI window. |
+| [**Cut and transpose**](https://github.com/DixelU/SAFC/wiki/Cut-and-Transpose) | `Cut & Transpose...` | Creates C&T module and opens up its GUI window. |
 | **Collapse all tracks** checkbox | | Enables merge of all tracks of the selected midi into one |
 | [**Pitch map**]() | `Pitch map ...` | Placeholder for pitch map's GUI. Unavailable |
 | [**Info collector**]() | `Collect info` | Opens up Single MIDI Info Collector window and starts "collection" immediately |
