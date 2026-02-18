@@ -29,7 +29,7 @@ The main window can be separated into 5 solid blocks. Each will be described in 
 1. [List manipulation buttons]()
 2. [Global settings prompt triggers]()
 3. [Modules global removal shortcuts]()
-4. [Settings]()
+4. [Global Settings](https://github.com/DixelU/SAFC/wiki/Global-Settings)
 5. [Merge]()
 
 *. [Simple Player (WIP)]()
