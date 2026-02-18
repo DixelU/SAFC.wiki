@@ -26,10 +26,11 @@ The main window can be separated into 5 solid blocks. Each will be described in 
 | ![laksjdlkasd](https://github.com/user-attachments/assets/eea7ae2b-8e83-4615-a022-857d0cd3af00) |
 
 0. [List of loaded MIDIs](https://github.com/DixelU/SAFC/wiki/List-of-loaded-MIDIs)
-1. [List manipulation buttons.]()
-2. [Global settings prompt triggers.]()
-3. [Modules global removal shortcuts.]()
-4. [Settings and conversion trigger.]()
+1. [List manipulation buttons]()
+2. [Global settings prompt triggers]()
+3. [Modules global removal shortcuts]()
+4. [Settings]()
+5. [Merge]()
 
 *. [Simple Player (WIP)]()
 
