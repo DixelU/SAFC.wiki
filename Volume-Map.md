@@ -5,9 +5,9 @@ The core mechanism is a **piecewise linear function** — it interpolates linear
 
 > **Note on wrapping:** If a line segment hits a horizontal border of the map, it wraps to the opposite side and continues in the same direction. This is  wont be fixed in an observable future.
 
-| Volume map as of 1.7.0.0 |
+| Volume map as of 1.4.5.0 |
 | --- |
-| <img width="561" height="663" alt="image" src="https://github.com/user-attachments/assets/8c23a919-bd19-4dfb-8b99-727b509d9239" /> |
+| <img width="536" height="625" alt="image" src="https://github.com/user-attachments/assets/d1cc5be7-1d7d-467f-a4ac-bf0088dab267" /> |
 
 
 | # | Element | Description |
