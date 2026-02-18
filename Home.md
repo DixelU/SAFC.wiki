@@ -39,4 +39,7 @@ Since UI was entirely made-up in a special "quasi-framework", some clarification
 
 - Inner windows. Windows behave essentially in a same way as you may expect them to behave in `MS Windows` or most of any other modern user friendly OS.  
 You can drag them, hover one above the other, pop one of windows to the top by clicking it. Obviously they cannot be detached from the app into the OS.
+- Most UI elements are active only when hovered, including input fields and maps. To type into an input field or manipulate an element with a keyboard, you must hover it with the mouse. The status of said element must visibly change to reflect its activation.
+  - Checkboxes are colored squares without text inside: **green-ish** = checked, **red-ish** = unchecked.
+  - Most buttons, input fields, and checkboxes have a tooltip that appears on hover. If one is missing, please report it.
 - UI scaling. Since inner width of a pixel is fixed, and cannot be changed after start - the UI might look quite too tiny on modern resolutions (4K/8K). You can always change the scaling in runtime by pressing `Alt+Arrow up/down`. 
