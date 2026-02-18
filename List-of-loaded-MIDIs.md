@@ -13,4 +13,4 @@ When list is getting too big, the big buttons above and bellow it are enabled, t
 |:---:|
 | <img width="747" height="756" alt="image" src="https://github.com/user-attachments/assets/2b795af0-39a1-4848-8ca3-edece695b8de" /> |
 
-This list also provides a way into the biggest part of SAFC functional. A `Per-MIDI settings window` internally called [Props. and sets.](https://github.com/DixelU/SAFC/wiki/Props.-and-sets.) You can call it for any particular MIDI by clicking on it with right mouse button. 
+This list also provides a way into the biggest part of SAFC's internals. A `Per-MIDI settings window` - internally called [Props. and sets.](https://github.com/DixelU/SAFC/wiki/Props.-and-sets.) You can call it for any particular MIDI by clicking on it with right mouse button. 
