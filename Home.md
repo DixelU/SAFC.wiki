@@ -21,12 +21,15 @@ As you open and maximize SAFC - you will see the following. The first thing to k
 Since all the UI is being drawn using a very basic framework, every single piece of UI was boiled down to the least amount of visible features. 
 The main window can be separated into 5 solid blocks. Each will be described in a wiki subpages. 
 
-| Blocks numeration |
+| Blocks enumeration |
 | :---: |
 | ![laksjdlkasd](https://github.com/user-attachments/assets/eea7ae2b-8e83-4615-a022-857d0cd3af00) |
 
 0. [List of loaded MIDIs](https://github.com/DixelU/SAFC/wiki/List-of-loaded-MIDIs)
 1. List manipulation buttons
+  1.1. Add MIDIs
+  1.2. Remove selected
+  1.3. Remove all
 2. Global settings prompt triggers
 3. Modules global removal shortcuts
 4. Global Settings
