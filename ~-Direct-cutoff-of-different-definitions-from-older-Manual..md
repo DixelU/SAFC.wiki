@@ -20,8 +20,9 @@ Currently unavailable module, allowing to surjectively convert pitch bending val
 	
 ## **`Sequence of events during merging`**
   - First stage of merging involves processing MIDIs one-by-one. Includes PPQ recalculation, filtering, internal data transformation e.t.c. The result of this stage is called `remnant` file and by default it'd be removed after final stage of the merge. Do note that this file is a valid MIDI file.
-  - R/I merge: Performs two kinds of merge at the same time. «Inplace merge» and «Regular merge» modules check if there are MIDIs to merge in corresponding to their names way. Result is correspondingly marked with postfix `I` or `R`. If both will be present - third stage will begin. Otherwise it stops as all midis will be merged. The result of this stage is also considered as a remnant. 
-  - Final merge: Just dumps header-less inplace merge result at the end of regular's midi file with fixing track's count. Supposed to run way more faster than 2nd stage.
+  - R/I merge: Performs two kinds of merge at the same time. «Inplace merge» and «Regular merge».
+    Modules check if there are MIDIs to merge in corresponding ways. The result is correspondingly marked with postfix `I` or `R`. If both will be present - third stage will begin. Otherwise it stops as all midis will be merged. The result of this stage is also considered as a remnant. 
+  - Final merge: Just dumps header-less inplace merge result at the end of regular's midi file with fixing track's count. Supposed to run way faster than second stage.
 
 ## **`«Merge remnant»`**
 Temporary files created during processing They normally have a postfix of `[number]_.mid`. Two additional remnant types exist:
