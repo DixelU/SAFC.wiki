@@ -16,7 +16,7 @@ Do note that once MIDI is loaded you have to manually click "play" button, so yo
 | Simulate lag/Allow unbuffered | `Simulate lag` | Switches the rendering mode, either allowing or disallowing visibility of unbuffered/partially loaded notes |
 | Synth selection | `Microsoft GS Wavetable` / `OmniMIDI` | Allows to choose the kind of synth to use for playback (KDMAPI support for OmniMIDI included) |
 | Maximise/Restore button | `Maximise` / `Restore` | Unwraps the player to take full window space for the MIDI player | 
-| Playback position slider | `----⏹-----------------------------------------` | Slider allowing adjust (and view) the current playback position of a MIDI |
+| Playback position slider | `----⏹--------------` | Slider allowing adjust (and view) the current playback position of a MIDI |
 
 
 | Maximised Simple MIDI player as of 1.7.0.0 |
