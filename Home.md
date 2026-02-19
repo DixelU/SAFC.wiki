@@ -46,7 +46,7 @@ The main window can be separated into 5 solid blocks. Each will be described in 
 
     4.2 `Save as...`
 
-5. Merge
+5. [Merge](https://github.com/DixelU/SAFC/wiki/Merging)
 
 `*` - [Simple Player (WIP)]()
 
