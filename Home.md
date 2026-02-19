@@ -48,7 +48,7 @@ The main window can be separated into 5 solid blocks. Each will be described in 
 
 5. [Merge](https://github.com/DixelU/SAFC/wiki/Merging)
 
-`*` - [Simple Player (WIP)]()
+`*` - [Simple Player](https://github.com/DixelU/SAFC/wiki/Simple-Player)
 
 
 ## 2. GUI Interactions.
