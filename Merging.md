@@ -1,4 +1,4 @@
-Jumpstarts the [merge process](https://github.com/DixelU/SAFC/wiki/~-Direct-cutoff-of-different-definitions-from-older-Manual.#sequence-of-events-during-merging) in the background and opens up the "SMRP Container" window 
+Jumpstarts the [merge process](https://github.com/DixelU/SAFC/wiki/~-Direct-cutoff-of-different-definitions-from-older-Manual.#sequence-of-events-during-merging) in the background and opens up the "SMRP Container" window.
 
 | `SMRP_CONTAINER` as of 1.7.0.0 |
 | --- |
@@ -20,3 +20,9 @@ Two simplified SMRP visualisers show progress (measured in processed tracks):
 | Stage 2 view as of 1.2.6.0 |
 | --- |
 | <img alt="image" src="https://github.com/user-attachments/assets/4046ca5c-38a4-46c4-aebd-2faff5b085ff" /> |
+
+## **Stage 3 — Finalization:**
+A minimal visualizer confirms the process is still running.
+
+
+When all processing is complete, the SMRP Container window closes and the Main window reappears.
