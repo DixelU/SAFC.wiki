@@ -2,10 +2,6 @@
 
 The editor was introduced in [v1.9.0.0](https://github.com/DixelU/SAFC/releases/tag/v1.9.0.0). It edits notes, velocity, channel controls, and tempo, with undo/redo and playback of unsaved edits.
 
-![MIDI editor shown in the v1.9.0.0 release](https://github.com/user-attachments/assets/78a686f4-839a-4aeb-94e9-dbc710e9767a)
-
-*Release screenshot; control placement can differ between builds.*
-
 ## Open, edit, and save
 
 1. Click **MIDI Editor** in the main window, then **Load MIDI**.

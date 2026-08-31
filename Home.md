@@ -30,6 +30,8 @@ The latest published release checked on **31 August 2026** is [v1.9.0.0 — Embe
 
 Features added after the release, such as frontmost-player drag-and-drop and sparse editor updates, are labeled as development behavior. Older illustrations are retained with version captions; their layouts may differ from your build. The guides describe source behavior and known limitations, not a guarantee that every MIDI or output device has been tested.
 
+<a id="2-gui-interactions"></a>
+
 ## How the interface works
 
 SAFC draws its own smaller windows inside the main application window. Drag their title bars to move them, and click a window to bring it to the front. They cannot be detached into separate Windows desktop windows.
@@ -39,6 +41,8 @@ SAFC draws its own smaller windows inside the main application window. Drag thei
 - Hover buttons, fields, and checkboxes to read their tooltips.
 - Use **Alt+Up / Alt+Down** to change UI scaling.
 - **Global settings** establishes defaults for newly added MIDIs. Each file also has its own settings; review both when a conversion gives an unexpected result.
+
+<a id="1-introduction"></a>
 
 ## Main merge window reference
 
