@@ -1,3 +1,9 @@
+# Global settings
+
+Open **Settings...** from the main window. Defaults in this window apply to newly added MIDIs; use [per-file properties](Props.-and-sets.) and **A2A** deliberately when changing existing inputs. Review event-removal defaults before assuming a conversion preserves all instruments and controllers.
+
+SAFC stores application preferences in the Windows registry. The [CLI](SAFC-CLI-%28Beta%29) also restores settings, so a configuration file does not automatically start from factory defaults.
+
 | Global application settings as of 1.7.0.0 |
 | --- |
 | <img alt="image" src="https://github.com/user-attachments/assets/88731bf5-c1c6-4e9f-b196-ef5c7830d42a" /> |
@@ -11,7 +17,7 @@
 | Font name input | `Arial` | Name of the font to use in fonted rendering mode. Press Enter to apply. _The font name is rendered in legacy mode on purpose_ |
 | Check for autoupdates | | Toggles SAFC's automatic self-updating routine |
 | Character height-to-width ratio | `2.500000` | Sets character default bounding box ratio; - *Adjust with mouse wheel on the gray plate or via the input field (press Enter)* |
-| Character height-to-width ratio stepping | `0.010000` | Adjust hom much said ratio changes on wheel scroll |
+| Character height-to-width ratio stepping | `0.010000` | Adjust how much the ratio changes on wheel scroll |
 | Character height | `15.00000` | Sets the character height for text rendering; - *Adjust with mouse wheel on the gray plate or via the input field (press Enter)* |
 | Enable / Disable fonts | `Disable fonts` | Toggles font-based text rendering. **Automatically closes SAFC** |
 | Apply | `Apply` | Applies all current settings. |

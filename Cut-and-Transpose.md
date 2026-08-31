@@ -9,15 +9,15 @@ Transposes notes and cuts them to a specified pitch range.
 | Key | Action |
 |-----|--------|
 | W / S | Transpose up / down |
-| Q / E | Move upper cut limit up / down |
-| A / D | Move lower cut limit up / down |
+| Q / E | Move upper cut limit down / up |
+| A / D | Move lower cut limit down / up |
 
 Notes within the cut frame are kept and transposed to their new position. If a transposed note falls outside the keyboard entirely, it is deleted.
 
 # Buttons and fields from left-to-right, top-to-bottom
 | Element | Description |
 |---------|-------------|
-| Widget area | The main keyboard visualizer and interaction area. Includes visualization of shifted and cut piano pane, as well as percise min/max key values and transpose value |
+| Widget area | The main keyboard visualizer and interaction area. Includes the shifted/cut keyboard and exact minimum key, maximum key, and transpose values. |
 | `Reset` | Sets transpose to 0 and allows all keys through |
 | `0-127 -> 128-255` | Transposes the MIDI by 128 keys. |
 | `Cut down to 128` | Sets transpose to 0 and removes all notes outside the standard range. This is the default state. |

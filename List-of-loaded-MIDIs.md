@@ -1,5 +1,8 @@
-The concept of list of loaded midis is quite well-known to most users. 
-The following picture shows the list with a few midis, and one of them being selected. 
+# List of loaded MIDIs
+
+This is the converter's input list. Add files with **Add MIDIs** or drop them onto the main merge window. It is separate from the document loaded in the [MIDI Editor](MIDI-Editor).
+
+The following picture shows several inputs with one selected.
 
 | List with a few midis |
 |:---:|
@@ -14,3 +17,7 @@ When list is getting too big, the big buttons above and bellow it are enabled, t
 | <img width="747" height="756" alt="image" src="https://github.com/user-attachments/assets/2b795af0-39a1-4848-8ca3-edece695b8de" /> |
 
 This list also provides a way into the biggest part of SAFC's internals. A `Per-MIDI settings window` - internally called [Props. and sets.](https://github.com/DixelU/SAFC/wiki/Props.-and-sets.) You can call it for any particular MIDI by clicking on it with right mouse button. 
+
+Use **Play MIDI** to open the first selected file in the [player](Simple-Player). In development builds after v1.9.0.0, drops go to the player instead when its inner window is frontmost. Bring the main window forward before dropping conversion inputs.
+
+Finish list changes before choosing **Save as...**, because regrouping the inputs can reset the default output destination.

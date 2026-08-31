@@ -1,0 +1,45 @@
+# Editor tools
+
+The [MIDI Editor](MIDI-Editor) includes four score tools. Open them with the **Chop**, **Flip**, **Claw**, and **LFO** buttons or their keyboard shortcuts.
+
+**Select notes first when you want a local edit.** With no selection, note-based tools target the active track. Previewing an entire dense track can take much more time and memory than transforming a small selection.
+
+## Preview, accept, and cancel
+
+Opening a tool creates a preview. Changing its settings replaces that preview from the original state, so repeated adjustments do not intentionally stack the same transformation. Accept the result using the tool's confirmation button to keep it as one undoable edit. **Cancel** or closing the tool discards the preview.
+
+## Chopper — Alt+U
+
+Splits notes into smaller pieces. Adjust the beat subdivision, time multiplier, and gap; choose whether slicing follows each note's start or the absolute score grid.
+
+Use it for repeated-note patterns or gated rhythms. Start with a short selection, inspect both the note lengths and the gaps, and then accept the result.
+
+## Flip — Alt+Y
+
+Mirrors note timing horizontally, pitch vertically, or both. The preserve-length option changes how a horizontal flip handles note starts and ends.
+
+This transforms the chosen notes. It is not an audio reversal and does not reverse an entire file's controller and tempo history.
+
+## Claw — Alt+W
+
+Slices periodic regions, removes part of them, and distorts the timing of the remaining pieces. Controls include the period, removal pattern, distortion, removal of very short results, and stretching the output back to its original duration.
+
+This can remove substantial parts of a selection. Inspect the preview before accepting, especially when using it on a whole track.
+
+## LFO — Alt+O
+
+Writes sine, triangle, or square modulation. Choose the bottom lane **before** opening LFO, then adjust the center, range, cycles, and phase.
+
+| Active lane | Result |
+| --- | --- |
+| Vel | Changes the velocities of the target notes. |
+| Pitch | Writes pitch-bend events. |
+| Pan | Writes CC10 events. |
+| CCVol | Writes CC7 events. |
+| Tempo | Unsupported; the UI reports that LFO does not target this lane. |
+
+Velocity modulation follows the selected notes, or the active track if nothing is selected. Controller modulation uses the selected time span, or the visible time range when there is no selection, on the active track and drawing channel. Modulation changes MIDI values; how it sounds depends on the receiving synth and its channel settings.
+
+For a simple linear change, you can instead right-drag a ramp directly in the [bottom lane](MIDI-Editor#bottom-lanes).
+
+Source reference: [tool implementation](https://github.com/DixelU/SAFC/blob/c72562d42f89b6240a5ac2389468e8ea965aa459/_SAFC_/SAFC_InnerModules/midi_editor_tools.cpp) and [tool UI](https://github.com/DixelU/SAFC/blob/c72562d42f89b6240a5ac2389468e8ea965aa459/_SAFC_/SAFCGUIF_Local/midi_editor_tools_ui.cpp).

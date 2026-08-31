@@ -1,16 +1,29 @@
-This page contains some of the definitions and explanations on different important features of SAFC from the old manual. 
+# MIDI concepts and conversion behavior
+
+This reference keeps the original manual page's URL and headings so older links remain usable. For a first conversion, start with [Getting started](Getting-Started).
 
 ## **PPQN**
-`~Pulses per quarter note` - i.e. maximum possible amount of minimal, non-zero length, non-overlapping notes in a single beat. Some apps also call it «MIDI Quality» and «Time base». Can be changed manually in per-MIDI settings and globally by clicking «Global PPQN».
+**PPQN / PPQ** means pulses (ticks) per quarter note. At 480 PPQ, a quarter note spans 480 ticks and a sixteenth note spans 120 ticks. It describes timing resolution, not audio quality. Raising PPQ does not recover timing detail that was absent from the input.
+
+PPQ conversion rescales event ticks to a new timebase. For a merge, use a common output PPQ for all inputs. SAFC normally derives a common value from the maximum input PPQ; per-file overrides and global controls can change it. Tempo maps still need separate consideration.
 	
 ## **Offset**
-Shift of the midi from the start. By default is calculated in original ticks (before PPQ change). May be switched to be calculated to "new ticks" - next to the offset field.
+A shift of the file on the output timeline. The switch next to the offset determines its units:
+
+- **After PPQ conversion:** the offset is measured in output ticks.
+- **Before PPQ conversion:** the offset is measured in input ticks and is rescaled with them.
+
+For an input at 480 PPQ converted to 960 PPQ, an offset of 480 means half a quarter note when applied after conversion, or one quarter note when applied before it. Check the switch rather than relying on old default descriptions; saved settings can change it. Negative offsets can trim events before the output start.
 
 ## **Tempo**
-Also known as BPM `~Beats per minute.`. Means exactly what it says. 
+Tempo is commonly shown as BPM, with MIDI tempo events specifying microseconds per quarter note. At a constant 120 BPM, one quarter note lasts half a second. With tempo changes, converting ticks to seconds requires the complete tempo map.
+
+The converter enables its tempo override for values **greater than 3 BPM**. Zero leaves the original values alone unless tempo events are filtered separately. Replacing tempo values changes playback timing. To remap ticks using the original timing map, use [Collect info → Copy time map](MIDI-Info-Collector#tempo-remapping-with-copy-time-map) before setting the target tempo.
+
+Merging files with different PPQ values does not automatically preserve several independent tempo maps on one shared timeline.
 
 ## *`Volume mapper`*
-The module, allowing to surjectively convert volumes of the notes with using graphed interface. More is in GUI’s info.
+Maps incoming note velocities to new velocities using a piecewise linear graph. This changes note velocity, not channel volume or an audio waveform. See [Volume Map](Volume-Map).
 
 ## *`Cut&Transpose tool`*
 The module, allowing to cut notes out of specific range and transpose notes in MIDIs. More is in GUI’s info.
@@ -33,12 +46,14 @@ Temporary files created during processing They normally have a postfix of `[numb
 A merge technique that minimizes the output track count. The first tracks of every MIDI are combined into one track, then the second tracks, then the third, and so on. If a MIDI runs out of tracks, it is ignored while others continue. The output has as many tracks as the input with the most tracks.
 
 ## What Events Does SAFC Count as "Important"?
-All non-meta events, plus end-of-track and tempo events.
+The configurable **important-event filter** determines whether processed track content contains any enabled event category. If no qualifying event is found, that track's buffered content is cleared. This is separate from deleting individual event types. See [Other MIDI settings](Other-MIDI-settings#important-event-filter) for the categories and the misleading historical label **piano**, which means note events.
 	
 ## `«Selection»`
-Allows to pass through **only** events within specified range. If there are notes right on the edge - they will be cut right on edge, passing only the part inside selection region. In order to restore the control change states, the latest (compared to the begining of the selection) CC events are moved to the border of the said selection.
+Restricts processing to a tick range. Notes crossing its boundaries can be clipped to the retained region; events outside it are filtered. The processor also carries relevant prior controller state to the selection boundary. A negative selection length disables a finite end limit; use start 0 and length -1 for the unrestricted range. This conversion range is separate from selecting notes in the editor.
 
 ## Additional features: 
 - **SAFC** checks for note events being «finished». Which means that if there’s not enough note-off events to finish every active note, additional ones will be added to the end of the track. It also checks if note-off event appears when there’s no corresponding note-on. Those events will ignored, with corresponding warning massage being printed out. 
 
 - Default save path is first MIDI’s file path (including filename and extension) + `.AfterSAFC.mid` postfix.
+
+Source reference: [settings construction](https://github.com/DixelU/SAFC/blob/c72562d42f89b6240a5ac2389468e8ea965aa459/_SAFC_/_SAFC_.cpp) and [processing transforms](https://github.com/DixelU/SAFC/blob/c72562d42f89b6240a5ac2389468e8ea965aa459/_SAFC_/SAFC_InnerModules/single_midi_processor_2.h).

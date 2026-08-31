@@ -1,9 +1,8 @@
-Allows surjective conversion of note velocities using a user-defined graph.
-I.e. every input will have its valid output. No values lost (bruh)
+Maps incoming note velocities to output velocities with a user-defined graph. Different input velocities can map to the same output, so the transformation is not necessarily reversible. It changes note velocity, not channel volume or an audio signal.
 
 The core mechanism is a **piecewise linear function** — it interpolates linearly between user-placed points on a 2D map.
 
-> **Note on wrapping:** If a line segment hits a horizontal border of the map, it wraps to the opposite side and continues in the same direction. This is  wont be fixed in an observable future.
+> Keep the output in the range your target MIDI software supports. The graph supports extended byte values and extrapolation; crossing the ordinary MIDI range is not a safe way to increase loudness. Check a converted copy before applying an extreme curve to a large file.
 
 | Volume map as of 1.4.5.0 |
 | --- |

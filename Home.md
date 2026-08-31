@@ -1,63 +1,67 @@
-# SAFC - Simple *and fast* converter
+# SAFC — Simple AF Complex
 
-| SAFC icon as is in v1.6 |
-| --- |
-| <img width="256" height="256" alt="_SAFC_-4" src="https://github.com/user-attachments/assets/de6bcb09-5cf1-4491-a5b6-d724c00637dd" /> |
+SAFC is a Windows MIDI converter and merger with an embedded MIDI player and piano-roll editor. It began as a tool for repairing difficult MIDI files and changing PPQ and tempo; combining MIDIs with different timebases grew out of that work.
 
-SAFC - is a low level (as of abstractions) midi converter (merger) with quite a few of low-level features written entirely (GUI + core) in C++.  
+The project is maintained as a legacy application. The current name, **Simple AF Complex**, reflects the player and editor added alongside the original converter.
 
-This converter's main desire was *and still is* mainly repairment of corrupted midis and [`PPQ`](https://github.com/DixelU/SAFC/wiki/~-Direct-cutoff-of-different-definitions-from-older-Manual.)/[`Tempo`](https://github.com/DixelU/SAFC/wiki/~-Direct-cutoff-of-different-definitions-from-older-Manual.) change. This is why it has *converter* in its name. Ability to merge midis with different PPQ values came as a side effect of this.
+<img width="128" height="128" alt="SAFC icon introduced in v1.6" src="https://github.com/user-attachments/assets/de6bcb09-5cf1-4491-a5b6-d724c00637dd" />
 
-The following manual will cover a few features one-by one and will be slowly expanding in the future.
-Though, i'd recommend to read this [text](https://github.com/DixelU/SAFC/wiki/~-Direct-cutoff-of-different-definitions-from-older-Manual.) before proceeding. 
+## Start here
 
-## 1. Introduction
-As you open and maximize SAFC - you will see the following. The first thing to keep in mind while using this version of converter - every interactable object is wrapped in some window-like object. So, you may say that SAFC is multi-windowed in some sense, though it doesn't use multiple `MS Windows` windows, but rather draws these windows inside the main window. 
+**New to SAFC? Read [Getting started](Getting-Started).** Keep your original MIDIs and save processed or edited results to a different path.
 
-|  SAFC's main window  |
-| :---: |
-| <img width="740" height="746" alt="image" src="https://github.com/user-attachments/assets/67f79d54-ce08-42ae-bfb2-0699a887d946" /> |
+| I want to… | Guide |
+| --- | --- |
+| Download and run SAFC | [Getting started](Getting-Started) · [Latest release](https://github.com/DixelU/SAFC/releases/latest) |
+| Convert, repair, or merge files | [MIDI list](List-of-loaded-MIDIs) · [Per-file properties](Props.-and-sets.) · [Merging](Merging) |
+| Understand PPQ, offsets, and tempo | [MIDI concepts](~-Direct-cutoff-of-different-definitions-from-older-Manual.) |
+| Change note velocities or pitch ranges | [Volume map](Volume-Map) · [Cut and transpose](Cut-and-Transpose) |
+| Filter events or handle unusual files | [Other MIDI settings](Other-MIDI-settings) · [MIDI quirks](Quricks-of-midi-standard) |
+| Inspect timing and note activity | [MIDI Info Collector](MIDI-Info-Collector) |
+| Listen to a MIDI | [Simple Player](Simple-Player) |
+| Edit notes, controllers, or tempo | [MIDI Editor](MIDI-Editor) · [Editor tools](Editor-Tools) |
+| Run conversion from a script | [CLI (beta)](SAFC-CLI-%28Beta%29) |
+| Adjust defaults or solve a problem | [Global settings](Global-Settings) · [Troubleshooting](Troubleshooting) |
+| Build the program or update these pages | [Building from source](Building-from-Source) · [Maintaining the wiki](Maintaining-the-Wiki) |
 
-Since all the UI is being drawn using a very basic framework, every single piece of UI was boiled down to the least amount of visible features. 
-The main window can be separated into 5 solid blocks. Each will be described in a wiki subpages. 
+## Version scope
 
-| Blocks enumeration |
-| :---: |
-| ![laksjdlkasd](https://github.com/user-attachments/assets/eea7ae2b-8e83-4615-a022-857d0cd3af00) |
+The latest published release checked on **31 August 2026** is [v1.9.0.0 — Embedded MIDI Editor](https://github.com/DixelU/SAFC/releases/tag/v1.9.0.0). These pages were also checked against development commit [`c72562d`](https://github.com/DixelU/SAFC/commit/c72562d42f89b6240a5ac2389468e8ea965aa459).
 
+Features added after the release, such as frontmost-player drag-and-drop and sparse editor updates, are labeled as development behavior. Older illustrations are retained with version captions; their layouts may differ from your build. The guides describe source behavior and known limitations, not a guarantee that every MIDI or output device has been tested.
 
-0. [List of loaded MIDIs](https://github.com/DixelU/SAFC/wiki/List-of-loaded-MIDIs)
+## How the interface works
 
-1. List manipulation buttons
+SAFC draws its own smaller windows inside the main application window. Drag their title bars to move them, and click a window to bring it to the front. They cannot be detached into separate Windows desktop windows.
 
-    1.1. Add MIDIs
+- Most controls receive keyboard input while hovered. Move the pointer over an input field before typing.
+- Checkboxes are colored squares: **green = enabled**, **red = disabled**.
+- Hover buttons, fields, and checkboxes to read their tooltips.
+- Use **Alt+Up / Alt+Down** to change UI scaling.
+- **Global settings** establishes defaults for newly added MIDIs. Each file also has its own settings; review both when a conversion gives an unexpected result.
 
-    1.2. Remove selected
+## Main merge window reference
 
-    1.3. Remove all
+The list holds conversion inputs. Left-click selects or deselects entries; right-click opens a file's properties. The surrounding controls add/remove files, apply global timing changes, remove processing modules, choose the output path, and start conversion.
 
-2. Global settings prompt triggers
+<details>
+<summary>Earlier main-window illustrations</summary>
 
-3. Modules global removal shortcuts
+These are the illustrations from the original wiki introduction, retained as a reference for the converter layout. They do not show every newer control.
 
-4. Global Settings
+<img width="740" height="746" alt="Earlier SAFC main merge window" src="https://github.com/user-attachments/assets/67f79d54-ce08-42ae-bfb2-0699a887d946" />
 
-    4.1 [`Settings...`](https://github.com/DixelU/SAFC/wiki/Global-Settings)
+![Earlier main window with control groups numbered](https://github.com/user-attachments/assets/eea7ae2b-8e83-4615-a022-857d0cd3af00)
 
-    4.2 `Save as...`
+| Group | Purpose |
+| --- | --- |
+| 0 | [List of loaded MIDIs](List-of-loaded-MIDIs). |
+| 1 | Add MIDIs, remove selected entries, or clear the list. |
+| 2 | Apply global PPQ, offset, or tempo changes. |
+| 3 | Remove processing modules from inputs. |
+| 4 | [Settings](Global-Settings) and output destination. |
+| 5 | [Start merge](Merging). |
 
-5. [Merge](https://github.com/DixelU/SAFC/wiki/Merging)
+</details>
 
-`*` - [Simple Player](https://github.com/DixelU/SAFC/wiki/Simple-Player)
-
-
-## 2. GUI Interactions.
-
-Since UI was entirely made-up in a special "quasi-framework", some clarifications about it are needed.
-
-- Inner windows. Windows behave essentially in a same way as you may expect them to behave in `MS Windows` or most of any other modern user friendly OS.  
-You can drag them, hover one above the other, pop one of windows to the top by clicking it. Obviously they cannot be detached from the app into the OS.
-- Most UI elements are active only when hovered, including input fields and maps. To type into an input field or manipulate an element with a keyboard, you must hover it with the mouse. The status of said element must visibly change to reflect its activation.
-  - Checkboxes are colored squares without text inside: **green-ish** = checked, **red-ish** = unchecked.
-  - Most buttons, input fields, and checkboxes have a tooltip that appears on hover. If one is missing, please report it.
-- UI scaling. Since inner width of a pixel is fixed, and cannot be changed after start - the UI might look quite too tiny on modern resolutions (4K/8K). You can always change the scaling in runtime by pressing `Alt+Arrow up/down`. 
+Project links: [source repository](https://github.com/DixelU/SAFC), [releases](https://github.com/DixelU/SAFC/releases), and [issue tracker](https://github.com/DixelU/SAFC/issues).

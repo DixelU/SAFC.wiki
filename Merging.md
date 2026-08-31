@@ -1,4 +1,18 @@
-Jumpstarts the [merge process](https://github.com/DixelU/SAFC/wiki/~-Direct-cutoff-of-different-definitions-from-older-Manual.#sequence-of-events-during-merging) in the background and opens up the "SMRP Container" window.
+# Merging and conversion
+
+**Start merge** runs the [processing sequence](https://github.com/DixelU/SAFC/wiki/~-Direct-cutoff-of-different-definitions-from-older-Manual.#sequence-of-events-during-merging) in the background and opens the **SMRP Container** progress window. A single input is valid when you only want conversion or repair.
+
+Choose a new output path after finishing changes to the input list. Review each file's settings before starting; filtering, selections, and modules can discard data.
+
+## Choosing a merge layout
+
+| Mode | Result |
+| --- | --- |
+| Regular merge | Keep the processed input tracks as separate tracks in the output. |
+| Inplace merge | Merge corresponding track positions from the participating files: first with first, second with second, and so on. |
+| Collapse all tracks | A per-input processing option that combines that file's tracks before the collection merge. Multichannel split can keep channel-separated output. |
+
+These modes share a timeline; they do not automatically place files end-to-end. Normalize PPQ, set offsets, and review tempo maps separately. Running-status compression disables inplace merging for an input.
 
 | `SMRP_CONTAINER` as of 1.7.0.0 |
 | --- |
@@ -25,4 +39,6 @@ Two simplified SMRP visualisers show progress (measured in processed tracks):
 A minimal visualizer confirms the process is still running.
 
 
-When all processing is complete, the SMRP Container window closes and the Main window reappears.
+When all processing is complete, the SMRP Container window closes and the Main window reappears. Reopen the output and check timing, track layout, instruments, and any warnings. Successful completion alone does not prove that all source data was preserved.
+
+Intermediate files are called **remnants**. Their cleanup is controlled by the per-file removal setting. See [MIDI concepts](~-Direct-cutoff-of-different-definitions-from-older-Manual.) and [Troubleshooting](Troubleshooting).
