@@ -2,6 +2,10 @@
 
 The embedded player reads MIDI events and sends them to an available Windows MIDI output or supported synth interface while displaying a piano-roll visualization. It is a MIDI player, not an audio renderer or a WAV exporter.
 
+![Maximised player paused on the demo MIDI, with colored notes and output-device controls visible](https://raw.githubusercontent.com/wiki/DixelU/SAFC/images/v1.9.1.0/player.png)
+
+*Player in the v1.9.1.0 development build, paused after briefly playing the [demo MIDI](https://raw.githubusercontent.com/wiki/DixelU/SAFC/examples/SAFC-wiki-demo.mid). The viewport-length slider is near its maximum. The device list reflects the capture machine, not a set of bundled synthesizers.*
+
 ## Open and play
 
 1. Add a MIDI to the [main list](List-of-loaded-MIDIs) and select it.

@@ -4,9 +4,20 @@ Open **Settings...** from the main window. Defaults in this window apply to newl
 
 SAFC stores application preferences in the Windows registry. The [CLI](SAFC-CLI-%28Beta%29) also restores settings, so a configuration file does not automatically start from factory defaults.
 
+![Application settings dialog in SAFC v1.9.1.0](https://raw.githubusercontent.com/wiki/DixelU/SAFC/images/v1.9.1.0/global-settings.png)
+
+*Global settings in the v1.9.1.0 development build. Values shown are the capture machine's preferences, not recommended or factory defaults. Hover the colored checkboxes and input fields for their names.*
+
+<details>
+<summary>Earlier settings illustration (v1.7.0.0)</summary>
+
 | Global application settings as of 1.7.0.0 |
 | --- |
 | <img alt="image" src="https://github.com/user-attachments/assets/88731bf5-c1c6-4e9f-b196-ef5c7830d42a" /> |
+
+</details>
+
+Example values in the table below refer to the earlier illustration.
 
 
 | Element | Seen as | Description |

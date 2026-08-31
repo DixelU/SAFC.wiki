@@ -28,7 +28,7 @@ The project is maintained as a legacy application. The current name, **Simple AF
 
 The latest published release checked on **31 August 2026** is [v1.9.0.0 — Embedded MIDI Editor](https://github.com/DixelU/SAFC/releases/tag/v1.9.0.0). These pages were also checked against development commit [`c72562d`](https://github.com/DixelU/SAFC/commit/c72562d42f89b6240a5ac2389468e8ea965aa459).
 
-Features added after the release, such as frontmost-player drag-and-drop and sparse editor updates, are labeled as development behavior. Older illustrations are retained with version captions; their layouts may differ from your build. The guides describe source behavior and known limitations, not a guarantee that every MIDI or output device has been tested.
+Features added after the release, such as frontmost-player drag-and-drop and sparse editor updates, are labeled as development behavior. Fresh screenshots show a **v1.9.1.0 development build**, not a newer published release. Older illustrations are retained with version captions; their layouts may differ from your build. The guides describe source behavior and known limitations, not a guarantee that every MIDI or output device has been tested.
 
 <a id="2-gui-interactions"></a>
 
@@ -47,6 +47,10 @@ SAFC draws its own smaller windows inside the main application window. Drag thei
 ## Main merge window reference
 
 The list holds conversion inputs. Left-click selects or deselects entries; right-click opens a file's properties. The surrounding controls add/remove files, apply global timing changes, remove processing modules, choose the output path, and start conversion.
+
+![SAFC main window with the demo MIDI selected and converter, player, and editor controls visible](https://raw.githubusercontent.com/wiki/DixelU/SAFC/images/v1.9.1.0/main.png)
+
+*Main window in the v1.9.1.0 development build, captured 31 August 2026. [Download the demo MIDI](https://raw.githubusercontent.com/wiki/DixelU/SAFC/examples/SAFC-wiki-demo.mid) or see the [editor](MIDI-Editor) and [player](Simple-Player) views of the same file.*
 
 <details>
 <summary>Earlier main-window illustrations</summary>

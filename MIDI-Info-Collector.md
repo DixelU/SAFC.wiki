@@ -2,6 +2,10 @@
 
 Right-click a file in the [main MIDI list](List-of-loaded-MIDIs), then click **Collect info** in [Props. and sets.](Props.-and-sets.). Collection starts immediately. Wait for it to finish before exporting data or copying the time map.
 
+![MIDI Info Collector after scanning the four-track demo, with tempo and polyphony graphs enabled](https://raw.githubusercontent.com/wiki/DixelU/SAFC/images/v1.9.1.0/midi-info.png)
+
+*Collector in the v1.9.1.0 development build. **Graph A** shows the demo's tempo change; **Graph B** shows polyphony. The lower NPS panel remained **Graph disabled** during this capture, even after collection finished.*
+
 ## What it shows
 
 The collector reads the MIDI's tracks and builds timing and note-activity information. Its graphs include tempo, polyphony, and notes per second. The status area shows collection progress and the track count found during parsing.

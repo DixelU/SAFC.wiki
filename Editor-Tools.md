@@ -6,7 +6,7 @@ The [MIDI Editor](MIDI-Editor) includes four score tools. Open them with the **C
 
 ## Preview, accept, and cancel
 
-Opening a tool creates a preview. Changing its settings replaces that preview from the original state, so repeated adjustments do not intentionally stack the same transformation. Accept the result using the tool's confirmation button to keep it as one undoable edit. **Cancel** or closing the tool discards the preview.
+Opening a tool creates a preview. Changing its settings replaces that preview from the original state, so repeated adjustments do not intentionally stack the same transformation. Click **Accept** to keep the result as one undoable edit. **Cancel** or closing the tool discards the preview.
 
 ## Chopper — Alt+U
 
@@ -14,9 +14,13 @@ Splits notes into smaller pieces. Adjust the beat subdivision, time multiplier, 
 
 Use it for repeated-note patterns or gated rhythms. Start with a short selection, inspect both the note lengths and the gaps, and then accept the result.
 
+![Chopper dialog previewing shorter repeated notes on the active melody track](https://raw.githubusercontent.com/wiki/DixelU/SAFC/images/v1.9.1.0/editor-chopper.png)
+
+*Chopper preview in the v1.9.1.0 development build. The demo melody is divided into shorter notes; the gray chord and bass tracks are unchanged. The preview has not been accepted.*
+
 ## Flip — Alt+Y
 
-Mirrors note timing horizontally, pitch vertically, or both. The preserve-length option changes how a horizontal flip handles note starts and ends.
+Mirrors note timing horizontally, pitch vertically, or both. **Preserve starts** changes how a horizontal flip handles note starts and ends.
 
 This transforms the chosen notes. It is not an audio reversal and does not reverse an entire file's controller and tempo history.
 
@@ -30,6 +34,10 @@ This can remove substantial parts of a selection. Inspect the preview before acc
 
 Writes sine, triangle, or square modulation. Choose the bottom lane **before** opening LFO, then adjust the center, range, cycles, and phase.
 
+![LFO dialog with a sine-shaped velocity preview in the bottom lane](https://raw.githubusercontent.com/wiki/DixelU/SAFC/images/v1.9.1.0/editor-lfo.png)
+
+*LFO preview in the v1.9.1.0 development build, with **Vel** selected. The bottom bars show the proposed sine-shaped velocity pattern; note pitches and timing stay in place.*
+
 | Active lane | Result |
 | --- | --- |
 | Vel | Changes the velocities of the target notes. |
@@ -41,5 +49,7 @@ Writes sine, triangle, or square modulation. Choose the bottom lane **before** o
 Velocity modulation follows the selected notes, or the active track if nothing is selected. Controller modulation uses the selected time span, or the visible time range when there is no selection, on the active track and drawing channel. Modulation changes MIDI values; how it sounds depends on the receiving synth and its channel settings.
 
 For a simple linear change, you can instead right-drag a ramp directly in the [bottom lane](MIDI-Editor#bottom-lanes).
+
+Both screenshots use the [original demo MIDI](https://raw.githubusercontent.com/wiki/DixelU/SAFC/examples/SAFC-wiki-demo.mid). Hover a numeric field or its gray adjustment plate to see its tooltip. See [screenshot notes](Maintaining-the-Wiki#screenshots-and-demo-midi) for the capture version and setup.
 
 Source reference: [tool implementation](https://github.com/DixelU/SAFC/blob/c72562d42f89b6240a5ac2389468e8ea965aa459/_SAFC_/SAFC_InnerModules/midi_editor_tools.cpp) and [tool UI](https://github.com/DixelU/SAFC/blob/c72562d42f89b6240a5ac2389468e8ea965aa459/_SAFC_/SAFCGUIF_Local/midi_editor_tools_ui.cpp).

@@ -2,6 +2,10 @@
 
 The editor was introduced in [v1.9.0.0](https://github.com/DixelU/SAFC/releases/tag/v1.9.0.0). It edits notes, velocity, channel controls, and tempo, with undo/redo and playback of unsaved edits.
 
+![Maximised MIDI editor with orange melody notes, gray ghost tracks, and the velocity lane](https://raw.githubusercontent.com/wiki/DixelU/SAFC/images/v1.9.1.0/editor.png)
+
+*SAFC v1.9.1.0 development build, captured 31 August 2026. Track 1 (Melody) is active; the chord and bass tracks appear in gray. The status counts 52 notes across the document. [Download the demo MIDI](https://raw.githubusercontent.com/wiki/DixelU/SAFC/examples/SAFC-wiki-demo.mid).*
+
 ## Open, edit, and save
 
 1. Click **MIDI Editor** in the main window, then **Load MIDI**.

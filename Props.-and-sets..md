@@ -1,10 +1,21 @@
+# Per-file properties
+
+Right-click a file in the [MIDI list](List-of-loaded-MIDIs) to edit its conversion settings. Click **Apply** after changing fields. These settings affect conversion/merging; the player opens the source file and the editor has its own document.
+
+![Per-file properties of the original four-track, 480 PPQ demo MIDI](https://raw.githubusercontent.com/wiki/DixelU/SAFC/images/v1.9.1.0/file-properties.png)
+
+*Props. and sets. in the v1.9.1.0 development build. The demo uses 480 PPQ, offset 0, and no tempo override. **Time map status: Empty** means no collector time map has been copied into these conversion settings.*
+
+<details>
+<summary>Earlier properties illustration (v1.6.2.0)</summary>
+
 | **Props. and sets. window** as is in 1.6.2.0 |
 | :---: |
 | <img width="387" height="445" alt="image" src="https://github.com/user-attachments/assets/907ee4b9-69ce-45de-b323-ea7fa4031297" /> |
 
-Right-click a file in the [MIDI list](List-of-loaded-MIDIs) to edit its conversion settings. Click **Apply** after changing fields. These settings affect conversion/merging; the player opens the source file and the editor has its own document.
+</details>
 
-The illustration is from v1.6.2.0. Use the control names and tooltips when your layout differs.
+Example values in the table below refer to the earlier illustration. Use the control names and tooltips when your layout differs.
 
 ## Buttons and fields from left-to-right, top-to-bottom:
 | Name | Seen as | Description |
