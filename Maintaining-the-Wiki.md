@@ -37,7 +37,7 @@ The PNGs are real captures of the application client area at **904 × 881 pixels
 | `images/v1.9.1.0/editor-chopper.png` | [Chopper](Editor-Tools#chopper--altu) |
 | `images/v1.9.1.0/editor-lfo.png` | [LFO](Editor-Tools#lfo--alto) |
 | `images/v1.9.1.0/player.png` | [Simple Player](Simple-Player) |
-| `images/v1.9.1.0/file-properties.png` | [Per-file properties](Props.-and-sets.) |
+| `images/v1.9.1.0/properties.png` | [Per-file properties](Props.-and-sets.) |
 | `images/v1.9.1.0/midi-info.png` | [MIDI Info Collector](MIDI-Info-Collector) |
 | `images/v1.9.1.0/global-settings.png` | [Global settings](Global-Settings) |
 

@@ -2,7 +2,7 @@
 
 Right-click a file in the [MIDI list](List-of-loaded-MIDIs) to edit its conversion settings. Click **Apply** after changing fields. These settings affect conversion/merging; the player opens the source file and the editor has its own document.
 
-![Per-file properties of the original four-track, 480 PPQ demo MIDI](https://raw.githubusercontent.com/wiki/DixelU/SAFC/images/v1.9.1.0/file-properties.png)
+![Per-file properties of the original four-track, 480 PPQ demo MIDI](https://raw.githubusercontent.com/wiki/DixelU/SAFC/images/v1.9.1.0/properties.png)
 
 *Props. and sets. in the v1.9.1.0 development build. The demo uses 480 PPQ, offset 0, and no tempo override. **Time map status: Empty** means no collector time map has been copied into these conversion settings.*
 
