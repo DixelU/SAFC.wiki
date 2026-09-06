@@ -1,3 +1,3 @@
 [Home](Home) · [Getting started](Getting-Started) · [Troubleshooting](Troubleshooting) · [Source](https://github.com/DixelU/SAFC) · [Downloads](https://github.com/DixelU/SAFC/releases/latest)
 
-Documentation reviewed on 31 August 2026 against release v1.9.0.0 and development commit c72562d. Later development behavior is labeled where it differs. Fresh screenshots show development build v1.9.1.0; historical images retain their version captions. [Screenshot notes and demo MIDI](Maintaining-the-Wiki#screenshots-and-demo-midi).
+Documentation reviewed on 6 September 2026. Published release: v1.9.0.0. [Upcoming 1.10](Whats-new-in-1.10) is based on development commit e863e16 and identified pending fixes; see the [review baseline](Maintaining-the-Wiki#documentation-baseline). Screenshots retain their original version captions and do not show the new 1.10 dialogs. [Screenshot notes and demo MIDI](Maintaining-the-Wiki#screenshots-and-demo-midi).

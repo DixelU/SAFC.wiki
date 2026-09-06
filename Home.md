@@ -19,6 +19,9 @@ The project is maintained as a legacy application. The current name, **Simple AF
 | Filter events or handle unusual files | [Other MIDI settings](Other-MIDI-settings) · [MIDI quirks](Quricks-of-midi-standard) |
 | Inspect timing and note activity | [MIDI Info Collector](MIDI-Info-Collector) |
 | Listen to a MIDI | [Simple Player](Simple-Player) |
+| Play a compressed MIDI or nested archive | [Compressed MIDI and archives](Simple-Player#compressed-midi-and-archives) |
+| Choose a SoundFont or configure embedded audio | [SYNCore output](SYNCore-Output) |
+| Export a piano-roll video with audio | [MP4 export (beta)](MP4-Export) |
 | Edit notes, controllers, or tempo | [MIDI Editor](MIDI-Editor) · [Editor tools](Editor-Tools) |
 | Run conversion from a script | [CLI (beta)](SAFC-CLI-%28Beta%29) |
 | Adjust defaults or solve a problem | [Global settings](Global-Settings) · [Troubleshooting](Troubleshooting) |
@@ -26,9 +29,9 @@ The project is maintained as a legacy application. The current name, **Simple AF
 
 ## Version scope
 
-The latest published release checked on **31 August 2026** is [v1.9.0.0 — Embedded MIDI Editor](https://github.com/DixelU/SAFC/releases/tag/v1.9.0.0). These pages were also checked against development commit [`c72562d`](https://github.com/DixelU/SAFC/commit/c72562d42f89b6240a5ac2389468e8ea965aa459).
+The latest published release checked on **6 September 2026** is [v1.9.0.0 — Embedded MIDI Editor](https://github.com/DixelU/SAFC/releases/tag/v1.9.0.0). **Version 1.10 is upcoming**, and its new controls and workflows are documented in [What's new in 1.10](Whats-new-in-1.10).
 
-Features added after the release, such as frontmost-player drag-and-drop and sparse editor updates, are labeled as development behavior. Fresh screenshots show a **v1.9.1.0 development build**, not a newer published release. Older illustrations are retained with version captions; their layouts may differ from your build. The guides describe source behavior and known limitations, not a guarantee that every MIDI or output device has been tested.
+The 1.10 review uses development commit [`e863e16`](https://github.com/DixelU/SAFC/commit/e863e1680b59d3f357e2f356d27f818c4afed96e) and the maintainer's pending synth and render fixes, identified in the [documentation baseline](Maintaining-the-Wiki#documentation-baseline). Screenshots still show the **v1.9.1.0 development build** captured on 31 August, or explicitly captioned older versions. They do not show the new Tools menu, SYNCore setup, or MP4 dialog. The guides describe checked source behavior and known limitations; they are not a guarantee that every MIDI or output device has been tested.
 
 <a id="2-gui-interactions"></a>
 
@@ -47,6 +50,8 @@ SAFC draws its own smaller windows inside the main application window. Drag thei
 ## Main merge window reference
 
 The list holds conversion inputs. Left-click selects or deselects entries; right-click opens a file's properties. The surrounding controls add/remove files, apply global timing changes, remove processing modules, choose the output path, and start conversion.
+
+**In upcoming 1.10**, open **Tools...** to reach **On-drive MIDI Player** or **Piano roll editor**. The player can open a file directly without adding it to the conversion list. The older screenshot below still shows the previous player and editor buttons.
 
 ![SAFC main window with the demo MIDI selected and converter, player, and editor controls visible](https://raw.githubusercontent.com/wiki/DixelU/SAFC/images/v1.9.1.0/main.png)
 

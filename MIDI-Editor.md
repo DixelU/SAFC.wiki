@@ -8,11 +8,11 @@ The editor was introduced in [v1.9.0.0](https://github.com/DixelU/SAFC/releases/
 
 ## Open, edit, and save
 
-1. Click **MIDI Editor** in the main window, then **Load MIDI**.
+1. In the upcoming **1.10**, open **Tools... > Piano roll editor**, then **Load MIDI**. Earlier builds have a **MIDI Editor** button in the main window.
 2. Choose a track in the track list, or use **Next track / Prev track** to cycle through tracks containing notes.
 3. Zoom into the area you want to edit. Select notes before moving them or applying a tool to a small region.
 4. Use **Play** to listen from the beginning, or **Play from view** to start at the visible range's first tick.
-5. Click **Save MIDI** or press **Ctrl+S** and choose a new filename. Both open a save dialog.
+5. Click **Save MIDI** or press **Ctrl+S** and choose a new filename. Both open a save dialog. In the 1.10 development build, a name without an extension receives `.mid` automatically.
 
 **Save before loading another file or closing SAFC.** Loading resets the document and undo history; do not rely on an unsaved-changes prompt. **Back** returns to the main merge interface. To merge your edits, save them and add the resulting file to the merge list.
 
@@ -93,9 +93,13 @@ For generated modulation and note transformations, see [Editor Tools](Editor-Too
 
 ## Playback and MIDI output
 
-The editor shares the [player's MIDI output](Simple-Player). To choose a synth, open the player from a selected MIDI in the main list, select the device, and stop player playback before returning to the editor.
+The editor shares the [player's output selection](Simple-Player), including note audition while drawing or selecting notes. In the upcoming **1.10**, this can be a WinMM MIDI device or **SYNCore (embedded)**. The editor has no separate output selector.
+
+For an external MIDI output, open the player, use **Stop**, select the device, and return to the editor. For embedded synthesis, use **Stop**, then open **Settings... > SYNCore...** and choose an SF2/SFZ bank or **Built-in sine**; either button also selects SYNCore. Use **Stop** before changing synthesis preferences too; **Pause** keeps the playback session active. See [SYNCore Output](SYNCore-Output) for setup, saved preferences, and the status display.
 
 Editor playback includes the current unsaved edits and does not require exporting a temporary MIDI. Restart playback to hear changes made after playback was prepared. The editor and player share one playback engine; they are not independent simultaneous players.
+
+To make an [MP4 export](MP4-Export) of your edits, save the MIDI, open that saved file in the player, and render it there. MP4 export does not take an unsaved editor snapshot.
 
 ## File format and large-file limitations
 
@@ -106,4 +110,4 @@ Editor playback includes the current unsaved edits and does not require exportin
 - Memory mapping avoids an extra input-file copy, but the editor still builds note/event data in memory. Saving and preparing playback also require additional memory; huge files are not free to load or export.
 - Development builds after v1.9.0.0 use a sparse edit overlay to reduce work for small edits to large scores. This is an implementation improvement, not a guarantee for arbitrary multi-gigabyte files.
 
-Documentation checked against [editor interaction code](https://github.com/DixelU/SAFC/blob/c72562d42f89b6240a5ac2389468e8ea965aa459/_SAFC_/SAFCGUIF_Local/midi_editor_viewer.h), [editor file I/O](https://github.com/DixelU/SAFC/blob/c72562d42f89b6240a5ac2389468e8ea965aa459/_SAFC_/SAFC_InnerModules/midi_editor.h), and the [GUI callbacks](https://github.com/DixelU/SAFC/blob/c72562d42f89b6240a5ac2389468e8ea965aa459/_SAFC_/_SAFC_.cpp). These are source checks, not a claim of testing every shortcut, synth, or file in the GUI.
+Documentation checked against the 1.10 development sources on 6 September 2026: [editor interaction code](https://github.com/DixelU/SAFC/blob/e863e1680b59d3f357e2f356d27f818c4afed96e/_SAFC_/SAFCGUIF_Local/midi_editor_viewer.h), [editor file I/O](https://github.com/DixelU/SAFC/blob/e863e1680b59d3f357e2f356d27f818c4afed96e/_SAFC_/SAFC_InnerModules/midi_editor.h), and the [GUI callbacks](https://github.com/DixelU/SAFC/blob/e863e1680b59d3f357e2f356d27f818c4afed96e/_SAFC_/_SAFC_.cpp). These are source checks, not a claim of testing every shortcut, synth, or file in the GUI. The screenshots above retain their original v1.9.1.0 capture captions.

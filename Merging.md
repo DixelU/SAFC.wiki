@@ -1,6 +1,6 @@
 # Merging and conversion
 
-**Start merge** runs the [processing sequence](https://github.com/DixelU/SAFC/wiki/~-Direct-cutoff-of-different-definitions-from-older-Manual.#sequence-of-events-during-merging) in the background and opens the **SMRP Container** progress window. A single input is valid when you only want conversion or repair.
+**Start merging** runs the [processing sequence](https://github.com/DixelU/SAFC/wiki/~-Direct-cutoff-of-different-definitions-from-older-Manual.#sequence-of-events-during-merging) in the background and opens the **SMRP Container** progress window. A single input is valid when you only want conversion or repair.
 
 Choose a new output path after finishing changes to the input list. Review each file's settings before starting; filtering, selections, and modules can discard data.
 
@@ -42,3 +42,7 @@ A minimal visualizer confirms the process is still running.
 When all processing is complete, the SMRP Container window closes and the Main window reappears. Reopen the output and check timing, track layout, instruments, and any warnings. Successful completion alone does not prove that all source data was preserved.
 
 Intermediate files are called **remnants**. Their cleanup is controlled by the per-file removal setting. See [MIDI concepts](~-Direct-cutoff-of-different-definitions-from-older-Manual.) and [Troubleshooting](Troubleshooting).
+
+## Failure reporting in upcoming 1.10
+
+Background processing and merge stages now pass failures back to the main window. If an error is reported, read its stage and detail and check the destination before using any result. A progress window closing after a failure does not mean a complete MIDI was produced. This change does not add an interactive merge-cancel control.

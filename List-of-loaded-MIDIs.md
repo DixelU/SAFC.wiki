@@ -18,6 +18,8 @@ When list is getting too big, the big buttons above and bellow it are enabled, t
 
 This list also provides a way into the biggest part of SAFC's internals. A `Per-MIDI settings window` - internally called [Props. and sets.](https://github.com/DixelU/SAFC/wiki/Props.-and-sets.) You can call it for any particular MIDI by clicking on it with right mouse button. 
 
-Use **Play MIDI** to open the first selected file in the [player](Simple-Player). In development builds after v1.9.0.0, drops go to the player instead when its inner window is frontmost. Bring the main window forward before dropping conversion inputs.
+In **upcoming 1.10**, open **Tools... → On-drive MIDI Player → Browse...** to choose a source for the [player](Simple-Player). The player opens MIDI files and supported archives independently of this list. The **Play MIDI** button that opens the first selected list entry belongs to v1.9.0.0 and older layouts.
+
+When **Simple MIDI player** or **Open MIDI or archive** is the frontmost inner window in 1.10, dropping files opens the first non-empty filename in the player. It does not add the dropped files to this list or create a playlist. Bring the main window forward before dropping conversion inputs. Archive playback support does not add archive conversion or archive editing to the other tools.
 
 Finish list changes before choosing **Save as...**, because regrouping the inputs can reset the default output destination.

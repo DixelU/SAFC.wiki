@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Getting started](Getting-Started)
+- [What's new in 1.10 (upcoming)](Whats-new-in-1.10)
 - [MIDI concepts](~-Direct-cutoff-of-different-definitions-from-older-Manual.)
 
 **Conversion and merging**
@@ -18,6 +19,8 @@
 **Playing and editing**
 
 - [Simple Player](Simple-Player)
+- [SYNCore output](SYNCore-Output)
+- [MP4 export (beta)](MP4-Export)
 - [MIDI Editor](MIDI-Editor)
 - [Editor tools](Editor-Tools)
 

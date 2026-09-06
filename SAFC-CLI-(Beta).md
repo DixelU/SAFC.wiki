@@ -104,6 +104,12 @@ These observations come from the parser and settings code in both v1.9.0.0 and t
 - **Do not use the process exit code alone as proof of success.** Some configuration-error paths print an error and return normally. Inspect console output and verify that a valid output file was produced.
 - Check every input path before running. The beta parser assumes a valid configuration; malformed entries and rejected inputs are not a robust batch-validation interface.
 
-No CLI runtime regression test was performed for this documentation revision. The application code was not changed to fix these issues.
+## Upcoming 1.10
 
-Source reference: [`safc_cli_runtime` and settings setters](https://github.com/DixelU/SAFC/blob/c72562d42f89b6240a5ac2389468e8ea965aa459/_SAFC_/_SAFC_.cpp). See also [MIDI concepts](~-Direct-cutoff-of-different-definitions-from-older-Manual.) and [Other MIDI settings](Other-MIDI-settings).
+The CLI remains the MIDI conversion/merge interface. The new archive-player, SYNCore setup, and MP4-render controls are GUI workflows; this JSON format does not gain playback or MP4-export commands.
+
+The 1.10 implementation checks for background failures after input processing, the regular/inplace merge, and finalization, and raises the reported merge error instead of proceeding to the next stage. This does not fix the earlier configuration paths that print an error and return normally: keep checking console output and the actual file rather than treating the process exit code as complete validation.
+
+No CLI runtime regression test was performed for this documentation revision. The application code was not changed as part of the wiki update.
+
+Source reference: [`safc_cli_runtime` and settings setters in the 1.10 baseline](https://github.com/DixelU/SAFC/blob/e863e1680b59d3f357e2f356d27f818c4afed96e/_SAFC_/_SAFC_.cpp). See also [MIDI concepts](~-Direct-cutoff-of-different-definitions-from-older-Manual.) and [Other MIDI settings](Other-MIDI-settings).

@@ -26,7 +26,7 @@ Pushing updates the public wiki directly. It is separate from pushing applicatio
 
 ## Screenshots and demo MIDI
 
-The current screenshot set was captured on **31 August 2026** from the maintainer's local **Windows x64 v1.9.1.0 development build**, based on the source revision below. The maintainer disabled the anniversary popup before the capture. This build is newer than the published v1.9.0.0 release.
+The existing screenshot set was captured on **31 August 2026** from the maintainer's local **Windows x64 v1.9.1.0 development build**, based on [`c72562d`](https://github.com/DixelU/SAFC/commit/c72562d42f89b6240a5ac2389468e8ea965aa459). The maintainer disabled the anniversary popup before the capture. This build is newer than the published v1.9.0.0 release, and older than the upcoming 1.10 interface.
 
 The PNGs are real captures of the application client area at **904 × 881 pixels**. The editor and player were maximised inside SAFC. The application pixels were not retouched or replaced with generated UI. Settings and MIDI output devices shown belong to the capture machine; they are not recommended defaults or bundled synthesizers.
 
@@ -47,8 +47,20 @@ Store new screenshots and sample assets in this wiki repository so cloning it re
 
 Screenshots establish what was displayed during those interactions. They do not prove every edit tool, export path, MIDI output device, or large-file workflow. In this capture the collector's tempo and polyphony graphs worked, while its bottom NPS panel remained disabled. Older remote illustrations are retained as versioned historical references.
 
+### Capturing the OpenGL interface
+
+Window-capture tools can fail on SAFC's OpenGL window even while the application is visible on the desktop. During the 6 September review, Windows Graphics Capture returned `SetIsBorderRequired failed` with `0x80004002` (interface not supported). No new screenshot set was captured in this review.
+
+For a subsequent capture, a fallback is to bring SAFC to the foreground and copy its visible desktop client rectangle with GDI (`Graphics.CopyFromScreen` / `BitBlt`). Obtain the client size with `GetClientRect` and its screen origin with `ClientToScreen`, using DPI-aware coordinates. Keep the window fully visible and unobscured: this method captures the pixels actually on the desktop, including any overlapping window. Inspect each PNG before publishing it. A successful capture of a title bar or blank client area is not a usable OpenGL screenshot.
+
+Capture new 1.10 images in a separate `images/v1.10.0.0/` directory. The useful additions are the **Tools...** menu, **Open MIDI or archive**, player, **SYNCore setup**, and **Render MP4** settings/progress. Use the existing demo MIDI and label the actual development binary and capture date. Do not present the older 1.9.1.0 screenshots as these new dialogs.
+
 ## Documentation baseline
 
-This revision was checked against application release [v1.9.0.0](https://github.com/DixelU/SAFC/releases/tag/v1.9.0.0) and development commit [`c72562d`](https://github.com/DixelU/SAFC/commit/c72562d42f89b6240a5ac2389468e8ea965aa459). The latest-release status was checked on 31 August 2026.
+The 1.10 documentation was reviewed on **6 September 2026** against development commit [`e863e16`](https://github.com/DixelU/SAFC/commit/e863e1680b59d3f357e2f356d27f818c4afed96e). The executable resource identifies version **1.10.0.0**. GitHub's latest-release API still reported [v1.9.0.0](https://github.com/DixelU/SAFC/releases/tag/v1.9.0.0) on that date.
+
+The maintainer's checkout also contained pending changes in the embedded SYNCore output, player, video-export code, and SYNCore submodule. The review included those changes. In particular, preserving dense embedded MIDI bursts and forwarding the player's overlap mode to MP4 preview/output are pending behavior beyond the linked `e863e16` source. Pages identify this scope rather than implying those changes already appear in that commit. Public source links use the committed baseline; recheck pending details against the eventual 1.10 release before removing development labels.
+
+The earlier conversion and editor-tool material was reviewed against `c72562d`; its existing source links and screenshots retain that baseline where the behavior did not change. The 1.10 pass updates entry points, player/archive operation, synthesis, rendering, build instructions, and relevant failure handling. It does not claim a fresh GUI or audio test of every pre-existing guide.
 
 Source inspection supports the described controls and known limitations. It does not replace GUI tests, synth/device tests, clean-machine builds, or real-file save/load validation. In particular, avoid publishing performance comparisons without a reproducible benchmark.

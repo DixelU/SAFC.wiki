@@ -4,6 +4,14 @@ Open **Settings...** from the main window. Defaults in this window apply to newl
 
 SAFC stores application preferences in the Windows registry. The [CLI](SAFC-CLI-%28Beta%29) also restores settings, so a configuration file does not automatically start from factory defaults.
 
+## Embedded sound in upcoming 1.10
+
+SYNCore-enabled builds add **SYNCore...** to this window. Open it to choose an SF2/SFZ bank, return to the built-in sine instrument, or configure synthesis rate, buffering, cohort limit, render threads, phase mode, gain, and limiter. Press **Stop** in the player or editor before applying sound changes; pausing alone does not release the playback lock.
+
+These preferences affect embedded player and editor audio. [MP4 export](MP4-Export) takes the same synthesis preferences when rendering starts; its AAC sample rate is a separate output setting. See [SYNCore output](SYNCore-Output) for the controls and accepted ranges. These sound settings are separate from conversion defaults and are not copied to MIDI files by **A2A**.
+
+## Conversion and interface settings
+
 ![Application settings dialog in SAFC v1.9.1.0](https://raw.githubusercontent.com/wiki/DixelU/SAFC/images/v1.9.1.0/global-settings.png)
 
 *Global settings in the v1.9.1.0 development build. Values shown are the capture machine's preferences, not recommended or factory defaults. Hover the colored checkboxes and input fields for their names.*

@@ -2,6 +2,8 @@
 
 The [MIDI Editor](MIDI-Editor) includes four score tools. Open them with the **Chop**, **Flip**, **Claw**, and **LFO** buttons or their keyboard shortcuts.
 
+These controls and shortcuts also apply to the upcoming **1.10**. Playback of tool results uses the editor's shared output, including [SYNCore](SYNCore-Output) when selected; restart playback after accepting an edit to hear the updated result.
+
 **Select notes first when you want a local edit.** With no selection, note-based tools target the active track. Previewing an entire dense track can take much more time and memory than transforming a small selection.
 
 ## Preview, accept, and cancel
@@ -52,4 +54,4 @@ For a simple linear change, you can instead right-drag a ramp directly in the [b
 
 Both screenshots use the [original demo MIDI](https://raw.githubusercontent.com/wiki/DixelU/SAFC/examples/SAFC-wiki-demo.mid). Hover a numeric field or its gray adjustment plate to see its tooltip. See [screenshot notes](Maintaining-the-Wiki#screenshots-and-demo-midi) for the capture version and setup.
 
-Source reference: [tool implementation](https://github.com/DixelU/SAFC/blob/c72562d42f89b6240a5ac2389468e8ea965aa459/_SAFC_/SAFC_InnerModules/midi_editor_tools.cpp) and [tool UI](https://github.com/DixelU/SAFC/blob/c72562d42f89b6240a5ac2389468e8ea965aa459/_SAFC_/SAFCGUIF_Local/midi_editor_tools_ui.cpp).
+Source reference, rechecked for 1.10 development on 6 September 2026: [tool implementation](https://github.com/DixelU/SAFC/blob/e863e1680b59d3f357e2f356d27f818c4afed96e/_SAFC_/SAFC_InnerModules/midi_editor_tools.cpp) and [tool UI](https://github.com/DixelU/SAFC/blob/e863e1680b59d3f357e2f356d27f818c4afed96e/_SAFC_/SAFCGUIF_Local/midi_editor_tools_ui.cpp). The screenshots retain their original v1.9.1.0 capture captions.
